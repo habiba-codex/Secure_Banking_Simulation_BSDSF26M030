@@ -1,0 +1,1200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Secure Bank - Online Banking Console App">
+    <title>Secure Bank - Online Banking</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ==============================
+         HOME / LANDING PAGE
+    =============================== -->
+
+    <div id="homePage" class="page">
+
+        <!-- Header -->
+        <header class="main-header">
+            <div class="container header-content">
+
+                <a href="#home" class="logo">
+                    <img src="assets/images/icons/bank.svg" alt="Bank Logo">
+                    <span>Secure Bank</span>
+                </a>
+
+                <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation">
+                    ☰
+                </button>
+
+                <nav class="main-nav" id="mainNav">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#services" class="nav-link">Services</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+
+                <div class="header-buttons">
+                    <button class="btn btn-outline" type="button" onclick="showLogin()">
+                        <img src="assets/images/icons/login.svg" alt="">
+                        Login
+                    </button>
+
+                    <button class="btn btn-primary" type="button" onclick="showRegister()">
+                        <img src="assets/images/icons/register.svg" alt="">
+                        Register
+                    </button>
+                </div>
+
+            </div>
+        </header>
+
+
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+
+                    <span class="hero-tag">
+                        <img src="assets/images/icons/security.svg" alt="">
+                        Digital Banking Made Simple
+                    </span>
+
+                    <h1>
+                        Banking Made
+                        <span>Simple & Interactive</span>
+                    </h1>
+
+                    <p>
+                        Manage your account, check balance, transfer money,
+                        and pay bills anytime, anywhere.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary btn-large" onclick="showLogin()" type="button">
+                            <img src="assets/images/icons/login.svg" alt="">
+                            Login to Account
+                        </button>
+
+                        <button class="btn btn-light btn-large" onclick="showRegister()" type="button">
+                            <img src="assets/images/icons/register.svg" alt="">
+                            Create Account
+                        </button>
+                    </div>
+
+                    <div class="hero-features">
+                        <div class="hero-feature">
+                            <img src="assets/images/icons/security.svg" alt="">
+                            <span>Safe & Secure</span>
+                        </div>
+
+                        <div class="hero-feature">
+                            <img src="assets/images/icons/transfer.svg" alt="">
+                            <span>Fast Transactions</span>
+                        </div>
+
+                        <div class="hero-feature">
+                            <img src="assets/images/icons/help.svg" alt="">
+                            <span>Easy Banking</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="hero-image">
+                    <div class="hero-image-card">
+                        <img src="assets/images/icons/bank.svg" alt="Bank illustration">
+                        <div class="hero-image-shield">
+                            <img src="assets/images/icons/security.svg" alt="Security">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- About Section -->
+        <section class="about-section section-padding" id="about">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span>About Us</span>
+                    <h2>Welcome to Secure Bank</h2>
+                    <p>
+                        A simple online banking system designed to make
+                        everyday banking services easier.
+                    </p>
+                </div>
+
+                <div class="about-content">
+
+                    <div class="about-image">
+                        <img src="assets/images/icons/bank.svg" alt="Secure Bank">
+                    </div>
+
+                    <div class="about-text">
+                        <h3>Simple Banking for Everyone</h3>
+
+                        <p>
+                            Secure Bank is an interactive online banking project
+                            where users can create accounts, check their
+                            balances, transfer money and pay utility bills.
+                        </p>
+
+                        <p>
+                            Our goal is to provide an easy-to-use banking
+                            experience through a simple and user-friendly
+                            website.
+                        </p>
+
+                        <p class="creator-credit">
+                            <strong>Designed &amp; Developed by:</strong> Habiba Yousaf
+                        </p>
+
+                        <div class="demo-notice" role="note" aria-label="Project demonstration notice">
+                            <strong>Student Project Demo:</strong>
+                            This website is a front-end simulation only. It does not connect to a real bank,
+                            process real payments, or provide real banking security. Use fictional test data only.
+                        </div>
+
+                        <button class="btn btn-primary" onclick="showRegister()" type="button">
+                            Get Started
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Services Section -->
+        <section class="services-section section-padding" id="services">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span>Our Services</span>
+                    <h2>Banking Services</h2>
+                    <p>Manage your everyday banking activities easily.</p>
+                </div>
+
+                <div class="services-grid">
+
+                    <div class="service-card">
+                        <img src="assets/images/icons/wallet.svg" alt="">
+                        <h3>View Balance</h3>
+                        <p>Check your available account balance.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <img src="assets/images/icons/transfer.svg" alt="">
+                        <h3>Money Transfer</h3>
+                        <p>Transfer money to another bank account.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <img src="assets/images/icons/water-bill.svg" alt="">
+                        <h3>Water Bill</h3>
+                        <p>Pay your water utility bills.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <img src="assets/images/icons/gas-bill.svg" alt="">
+                        <h3>Gas Bill</h3>
+                        <p>Pay your gas utility bills.</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Contact Section -->
+        <section class="contact-section section-padding" id="contact">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span>Contact Us</span>
+                    <h2>Get in Touch</h2>
+                    <p>Contact Habiba Yousaf on WhatsApp.</p>
+                </div>
+
+                <form class="contact-form" id="contactForm" onsubmit="sendContactToWhatsApp(event)">
+
+                    <div class="form-group">
+                        <label for="contactName">Full Name</label>
+                        <input type="text" id="contactName" name="name" placeholder="Enter your name" autocomplete="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactPhone">Phone Number</label>
+                        <input type="tel" id="contactPhone" name="phone" placeholder="Enter your phone number" autocomplete="tel" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactEmail">Email Address</label>
+                        <input type="email" id="contactEmail" name="email" placeholder="Enter your email" autocomplete="email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactMessage">Message</label>
+                        <textarea id="contactMessage" name="message" rows="4" placeholder="Write your message..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="contactConsent" required>
+                            I agree to share the details above with the website creator through WhatsApp.
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Continue to WhatsApp
+                    </button>
+
+                </form>
+
+            </div>
+        </section>
+
+
+        <!-- Footer -->
+        <footer class="main-footer">
+            <div class="container footer-content">
+
+                <div class="footer-brand">
+                    <img src="assets/images/icons/bank.svg" alt="">
+                    <span>Secure Bank</span>
+                </div>
+
+                <p>
+                    A student banking project built with
+                    HTML, CSS and JavaScript.
+                </p>
+
+                <p class="creator-credit">
+                    Designed &amp; Developed by <strong>Habiba Yousaf</strong>
+                </p>
+
+                <p class="copyright">
+                    &copy; 2026 Secure Bank. All Rights Reserved.
+                </p>
+
+            </div>
+        </footer>
+
+    </div>
+
+
+    <!-- ==============================
+         LOGIN PAGE
+    =============================== -->
+
+    <section id="loginPage" class="auth-page page hidden">
+
+        <div class="auth-container">
+
+            <div class="auth-illustration">
+                <img src="assets/images/icons/bank.svg" alt="Secure Banking">
+                <h2>Welcome to Secure Bank</h2>
+                <p>Access your banking services securely and easily.</p>
+
+                <div class="auth-benefits">
+                    <p>✓ Secure Account Access</p>
+                    <p>✓ Easy Money Transfers</p>
+                    <p>✓ Quick Bill Payments</p>
+                </div>
+            </div>
+
+            <div class="auth-form-container">
+
+                <button class="back-home" type="button" onclick="showHome()">
+                    ← Back to Home
+                </button>
+
+                <div class="auth-heading">
+                    <img src="assets/images/icons/login.svg" alt="">
+                    <h2>Login to Your Account</h2>
+                    <p>Enter your account details to continue.</p>
+                </div>
+
+                <form id="loginForm">
+
+                    <div class="form-group">
+                        <label for="loginAccount">Account Number</label>
+                        <div class="input-with-icon">
+                            <img src="assets/images/icons/card.svg" alt="">
+                            <input
+                                type="text"
+                                id="loginAccount"
+                                placeholder="Enter account number"
+                                maxlength="20"
+                                required
+                            >
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loginPin">5-Digit PIN</label>
+                        <div class="input-with-icon">
+                            <img src="assets/images/icons/lock.svg" alt="">
+                            <input
+                                type="password"
+                                id="loginPin"
+                                placeholder="Enter your PIN"
+                                inputmode="numeric"
+                                maxlength="5"
+                                required
+                            >
+                            <button type="button" class="password-toggle" data-target="loginPin" aria-label="Show PIN">
+                                Show
+                            </button>
+                        </div>
+                    </div>
+
+                    <p class="form-error" id="loginError"></p>
+
+                    <button type="submit" class="btn btn-primary btn-full">
+                        Login
+                    </button>
+
+                </form>
+
+                <p class="auth-switch">
+                    Don't have an account?
+                    <a href="#" onclick="showRegister(); return false;">Create Account</a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         REGISTRATION PAGE
+    =============================== -->
+
+    <section id="registerPage" class="auth-page page hidden">
+
+        <div class="auth-container">
+
+            <div class="auth-illustration">
+                <img src="assets/images/icons/security.svg" alt="Account Security">
+                <h2>Create Your Account</h2>
+                        <p class="demo-balance-note">Opening balance: Rs. 5 crore</p>
+                <p>Register today and explore our banking services.</p>
+
+                <div class="auth-benefits">
+                    <p>✓ Easy Account Registration</p>
+                    <p>✓ 5-Digit Secure PIN</p>
+                    <p>✓ Simple Banking Services</p>
+                </div>
+            </div>
+
+            <div class="auth-form-container">
+
+                <button class="back-home" type="button" onclick="showHome()">
+                    ← Back to Home
+                </button>
+
+                <div class="auth-heading">
+                    <img src="assets/images/icons/register.svg" alt="">
+                    <h2>Create New Account</h2>
+                    <p>Fill in your details to register.</p>
+                </div>
+
+                <form id="registerForm">
+
+                    <div class="form-group">
+                        <label for="registerName">Full Name</label>
+                        <input
+                            type="text"
+                            id="registerName"
+                            placeholder="Enter your full name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="registerCnic">CNIC Number</label>
+                        <input
+                            type="text"
+                            id="registerCnic"
+                            placeholder="XXXXX-XXXXXXX-X"
+                            maxlength="15"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="registerAccount">Bank Account Number</label>
+                        <input
+                            type="text"
+                            id="registerAccount"
+                            placeholder="Enter account number"
+                            maxlength="20"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="registerPin">Create 5-Digit PIN</label>
+                        <div class="input-with-icon">
+                            <input
+                                type="password"
+                                id="registerPin"
+                                placeholder="Create your PIN"
+                                inputmode="numeric"
+                                maxlength="5"
+                                required
+                            >
+                            <button type="button" class="password-toggle" data-target="registerPin" aria-label="Show PIN">
+                                Show
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPin">Confirm 5-Digit PIN</label>
+                        <input
+                            type="password"
+                            id="confirmPin"
+                            placeholder="Confirm your PIN"
+                            inputmode="numeric"
+                            maxlength="5"
+                            required
+                        >
+                    </div>
+
+                    <p class="form-error" id="registerError"></p>
+
+                    <button type="submit" class="btn btn-primary btn-full">
+                        Register Account
+                    </button>
+
+                </form>
+
+                <p class="auth-switch">
+                    Already have an account?
+                    <a href="#" onclick="showLogin(); return false;">Login Here</a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         BANKING DASHBOARD
+    =============================== -->
+
+    <section id="dashboardPage" class="dashboard-page page hidden">
+
+        <div class="dashboard-layout">
+
+            <!-- Sidebar -->
+            <aside class="sidebar" id="sidebar">
+
+                <div class="sidebar-logo">
+                    <img src="assets/images/icons/bank.svg" alt="">
+                    <div>
+                        <h2>Secure Bank</h2>
+                        <span>Online Banking</span>
+                    </div>
+                </div>
+
+                <nav class="sidebar-nav">
+
+                    <button class="sidebar-link active" data-section="dashboardSection">
+                        <img src="assets/images/icons/dashboard.svg" alt="">
+                        Dashboard
+                    </button>
+
+                    <button class="sidebar-link" data-section="balanceSection">
+                        <img src="assets/images/icons/balance.svg" alt="">
+                        View Balance
+                    </button>
+
+                    <button class="sidebar-link" data-section="transferSection">
+                        <img src="assets/images/icons/transfer.svg" alt="">
+                        Transfer Money
+                    </button>
+
+                    <button class="sidebar-link" data-section="waterSection">
+                        <img src="assets/images/icons/water-bill.svg" alt="">
+                        Pay Water Bill
+                    </button>
+
+                    <button class="sidebar-link" data-section="gasSection">
+                        <img src="assets/images/icons/gas-bill.svg" alt="">
+                        Pay Gas Bill
+                    </button>
+
+                    <button class="sidebar-link" data-section="transactionsSection">
+                        <img src="assets/images/icons/transactions.svg" alt="">
+                        Transactions
+                    </button>
+
+                    <button class="sidebar-link" data-section="profileSection">
+                        <img src="assets/images/icons/profile.svg" alt="">
+                        My Profile
+                    </button>
+
+                    <button class="sidebar-link" data-section="settingsSection">
+                        <img src="assets/images/icons/settings.svg" alt="">
+                        Settings
+                    </button>
+                    <button class="sidebar-link" data-section="accountsSection"><span class="nav-emoji">▣</span> Linked Accounts</button>
+                    <button class="sidebar-link" data-section="cardsSection"><span class="nav-emoji">▤</span> Virtual Cards</button>
+                    <button class="sidebar-link" data-section="analyticsSection"><span class="nav-emoji">▥</span> Analytics & Budget</button>
+                    <button class="sidebar-link" data-section="securitySection"><span class="nav-emoji">◇</span> Security Centre</button>
+                    <button class="sidebar-link" data-section="billsSection"><span class="nav-emoji">▧</span> Bill Payments</button>
+                    <button class="sidebar-link" data-section="supportSection"><span class="nav-emoji">✧</span> Help & Support</button>
+
+                </nav>
+
+                <div class="sidebar-bottom">
+                    <button class="sidebar-link logout-link" type="button" onclick="showLogoutModal()">
+                        <img src="assets/images/icons/logout.svg" alt="">
+                        Logout
+                    </button>
+                </div>
+
+            </aside>
+
+
+            <!-- Main Dashboard Area -->
+            <main class="dashboard-main">
+
+                <!-- Topbar -->
+                <header class="dashboard-topbar">
+
+                    <button class="sidebar-toggle" id="sidebarToggle" type="button" aria-label="Toggle sidebar">
+                        ☰
+                    </button>
+
+                    <div class="dashboard-search">
+                        <img src="assets/images/icons/help.svg" alt="">
+                        <input type="search" placeholder="Search services and transactions..." id="dashboardSearch">
+                    </div>
+
+                    <div class="topbar-user">
+                        <div class="user-avatar">
+                            <img src="assets/images/icons/profile.svg" alt="">
+                        </div>
+
+                        <div class="user-details">
+                            <strong id="topbarUserName">User Name</strong>
+                            <span>Account Holder</span>
+                        </div>
+                    </div>
+
+                </header>
+
+
+                <!-- Dashboard Sections -->
+                <div class="dashboard-content">
+
+
+                    <!-- Dashboard Home -->
+                    <section id="dashboardSection" class="dashboard-section active">
+
+                        <div class="dashboard-welcome">
+                            <h1>Welcome Back, <span id="welcomeUserName">User</span></h1>
+                            <p>Manage your account and banking services securely.</p>
+                            <p class="user-id-display">
+                                User ID: <strong id="dashboardUserId">SB-000001</strong>
+                            </p>
+                        </div>
+
+
+                        <!-- Summary Cards -->
+                        <div class="summary-grid">
+
+                            <div class="balance-card">
+                                <div class="balance-card-info">
+                                    <span>Account Balance</span>
+                                    <h2 id="dashboardBalance">Rs. 0.00</h2>
+                                    <small>Available Balance</small>
+                                </div>
+
+                                <img src="assets/images/icons/wallet.svg" alt="">
+                            </div>
+
+                            <div class="security-card">
+                                <img src="assets/images/icons/security.svg" alt="">
+                                <div>
+                                    <h3>Account Security</h3>
+                                    <p>✓ Account Active</p>
+                                    <p>✓ PIN Verified</p>
+                                    <p>✓ Login Protected</p>
+                                </div>
+                            </div>
+
+                        </div>
+
+
+                        <div class="insight-grid">
+                            <div class="mini-stat"><span>Monthly income</span><strong id="monthlyIncome">Rs. 0</strong><small>Monthly activity</small></div>
+                            <div class="mini-stat"><span>Monthly spending</span><strong id="monthlySpend">Rs. 0</strong><small>Monthly activity</small></div>
+                            <div class="mini-stat"><span>Linked institutions</span><strong id="linkedCount">1</strong><small>Linked connections</small></div>
+                        </div>
+
+                        <!-- Quick Actions -->
+                        <div class="content-card">
+
+                            <div class="card-heading">
+                                <h2>Quick Actions</h2>
+                            </div>
+
+                            <div class="quick-actions">
+
+                                <button class="quick-action" data-section="balanceSection">
+                                    <img src="assets/images/icons/wallet.svg" alt="">
+                                    <span>View Balance</span>
+                                </button>
+
+                                <button class="quick-action" data-section="transferSection">
+                                    <img src="assets/images/icons/transfer.svg" alt="">
+                                    <span>Transfer Money</span>
+                                </button>
+
+                                <button class="quick-action" data-section="waterSection">
+                                    <img src="assets/images/icons/water-bill.svg" alt="">
+                                    <span>Pay Water Bill</span>
+                                </button>
+
+                                <button class="quick-action" data-section="gasSection">
+                                    <img src="assets/images/icons/gas-bill.svg" alt="">
+                                    <span>Pay Gas Bill</span>
+                                </button>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Recent Transactions -->
+                        <div class="content-card">
+
+                            <div class="card-heading">
+                                <h2>Recent Transactions</h2>
+
+                                <button class="text-button" data-section="transactionsSection">
+                                    View All →
+                                </button>
+                            </div>
+
+                            <div class="table-wrapper">
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th>Date & Time</th>
+                                            <th>Transaction</th>
+                                            <th>Amount (Rs.)</th>
+                                            <th>Status</th>
+                                        </tr>
+                                    </thead>
+
+                                    <tbody id="recentTransactionsBody">
+                                        <tr>
+                                            <td colspan="4">No transactions available.</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- View Balance -->
+                    <section id="balanceSection" class="dashboard-section hidden">
+
+                        <div class="page-heading">
+                            <h1>Account Balance</h1>
+                            <p>Check your current account balance and details.</p>
+                        </div>
+
+                        <div class="large-balance-card">
+                            <img src="assets/images/icons/wallet.svg" alt="">
+                            <span>Current Available Balance</span>
+                            <h2 id="balancePageAmount">Rs. 0.00</h2>
+                        </div>
+
+                        <div class="content-card">
+                            <h2>Account Details</h2>
+
+                            <div class="detail-list">
+                                <div>
+                                    <span>Account Holder</span>
+                                    <strong id="balanceName">-</strong>
+                                </div>
+
+                                <div>
+                                    <span>User ID</span>
+                                    <strong id="balanceUserId">-</strong>
+                                </div>
+
+                                <div>
+                                    <span>Account Number</span>
+                                    <strong id="balanceAccount">-</strong>
+                                </div>
+
+                                <div>
+                                    <span>CNIC Number</span>
+                                    <strong id="balanceCnic">-</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                    </section>
+
+
+                    <!-- Transfer Money -->
+                    <section id="transferSection" class="dashboard-section hidden">
+
+                        <div class="page-heading">
+                            <h1>Transfer Money</h1>
+                            <p>Transfer money to another registered bank account.</p>
+                        </div>
+
+                        <div class="form-card">
+
+                            <div class="form-card-heading">
+                                <img src="assets/images/icons/transfer.svg" alt="">
+                                <div>
+                                    <h2>Money Transfer</h2>
+                                    <p>Enter recipient and transfer details.</p>
+                                </div>
+                            </div>
+
+                            <form id="transferForm">
+
+                                <div class="form-group">
+                                    <label for="recipientAccount">Recipient Account Number</label>
+                                    <input
+                                        type="text"
+                                        id="recipientAccount"
+                                        placeholder="Enter recipient account number"
+                                        required
+                                    >
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="transferAmount">Amount (PKR)</label>
+                                    <input
+                                        type="number"
+                                        id="transferAmount"
+                                        placeholder="Enter amount"
+                                        min="1"
+                                        step="0.01"
+                                        required
+                                    >
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="transferRemarks">Remarks (Optional)</label>
+                                    <textarea
+                                        id="transferRemarks"
+                                        rows="3"
+                                        placeholder="Enter transfer remarks"
+                                    ></textarea>
+                                </div>
+
+                                <p class="form-error" id="transferError"></p>
+
+                                <button type="submit" class="btn btn-primary btn-full">
+                                    Transfer Now
+                                </button>
+
+                            </form>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- Water Bill -->
+                    <section id="waterSection" class="dashboard-section hidden">
+
+                        <div class="page-heading">
+                            <h1>Pay Water Bill</h1>
+                            <p>Pay your water utility bill using your account balance.</p>
+                        </div>
+
+                        <div class="form-card">
+
+                            <div class="form-card-heading">
+                                <img src="assets/images/icons/water-bill.svg" alt="">
+                                <div>
+                                    <h2>Water Bill Payment</h2>
+                                    <p>Enter your water bill details.</p>
+                                </div>
+                            </div>
+
+                            <form id="waterForm">
+
+                                <div class="form-group">
+                                    <label for="waterReference">Water Bill Reference Number</label>
+                                    <input
+                                        type="text"
+                                        id="waterReference"
+                                        placeholder="Enter reference number"
+                                        required
+                                    >
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="waterAmount">Bill Amount (PKR)</label>
+                                    <input
+                                        type="number"
+                                        id="waterAmount"
+                                        placeholder="Enter bill amount"
+                                        min="1"
+                                        step="0.01"
+                                        required
+                                    >
+                                </div>
+
+                                <p class="form-error" id="waterError"></p>
+
+                                <button type="submit" class="btn btn-primary btn-full">
+                                    Pay Water Bill
+                                </button>
+
+                            </form>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- Gas Bill -->
+                    <section id="gasSection" class="dashboard-section hidden">
+
+                        <div class="page-heading">
+                            <h1>Pay Gas Bill</h1>
+                            <p>Pay your gas utility bill using your account balance.</p>
+                        </div>
+
+                        <div class="form-card">
+
+                            <div class="form-card-heading">
+                                <img src="assets/images/icons/gas-bill.svg" alt="">
+                                <div>
+                                    <h2>Gas Bill Payment</h2>
+                                    <p>Enter your gas bill details.</p>
+                                </div>
+                            </div>
+
+                            <form id="gasForm">
+
+                                <div class="form-group">
+                                    <label for="gasReference">Gas Bill Reference Number</label>
+                                    <input
+                                        type="text"
+                                        id="gasReference"
+                                        placeholder="Enter reference number"
+                                        required
+                                    >
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="gasAmount">Bill Amount (PKR)</label>
+                                    <input
+                                        type="number"
+                                        id="gasAmount"
+                                        placeholder="Enter bill amount"
+                                        min="1"
+                                        step="0.01"
+                                        required
+                                    >
+                                </div>
+
+                                <p class="form-error" id="gasError"></p>
+
+                                <button type="submit" class="btn btn-primary btn-full">
+                                    Pay Gas Bill
+                                </button>
+
+                            </form>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- Transaction History -->
+                    <section id="transactionsSection" class="dashboard-section hidden">
+
+                        <div class="page-heading">
+                            <h1>Transaction History</h1>
+                            <p>View all your account transactions.</p>
+                        </div>
+
+                        <div class="content-card">
+
+                            <div class="card-heading">
+                                <h2>All Transactions</h2><button class="btn btn-outline" id="downloadStatementBtn" type="button">Download statement</button>
+                            </div>
+
+                            <div class="table-wrapper">
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th>Transaction ID</th>
+                                            <th>Date & Time</th>
+                                            <th>Description</th>
+                                            <th>Amount (PKR)</th>
+                                            <th>Status</th>
+                                        </tr>
+                                    </thead>
+
+                                    <tbody id="allTransactionsBody">
+                                        <tr>
+                                            <td colspan="5">No transactions available.</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- User Profile -->
+                    <section id="profileSection" class="dashboard-section hidden">
+
+                        <div class="page-heading">
+                            <h1>My Profile</h1>
+                            <p>View your registered account information.</p>
+                        </div>
+
+                        <div class="content-card profile-card">
+
+                            <div class="profile-avatar">
+                                <img src="assets/images/icons/profile.svg" alt="">
+                            </div>
+
+                            <h2 id="profileName">User Name</h2>
+                            <span>Secure Bank Account Holder</span>
+
+                            <div class="detail-list">
+
+                                <div>
+                                    <span>User ID</span>
+                                    <strong id="profileUserId">-</strong>
+                                </div>
+
+                                <div>
+                                    <span>Full Name</span>
+                                    <strong id="profileFullName">-</strong>
+                                </div>
+
+                                <div>
+                                    <span>CNIC Number</span>
+                                    <strong id="profileCnic">-</strong>
+                                </div>
+
+                                <div>
+                                    <span>Account Number</span>
+                                    <strong id="profileAccount">-</strong>
+                                </div>
+
+                                <div>
+                                    <span>Account Status</span>
+                                    <strong class="status-success">Active</strong>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- Settings -->
+                    <section id="settingsSection" class="dashboard-section hidden">
+
+                        <div class="page-heading">
+                            <h1>Settings</h1>
+                            <p>Manage your basic banking preferences.</p>
+                        </div>
+
+                        <div class="content-card">
+
+                            <h2>Account Settings</h2>
+
+                            <div class="setting-item">
+                                <div>
+                                    <strong>Session Security</strong>
+                                    <p>Automatic logout after 2 minutes of inactivity.</p>
+                                </div>
+                                <img src="assets/images/icons/security.svg" alt="">
+                            </div>
+
+                            <div class="setting-item">
+                                <div>
+                                    <strong>Account Information</strong>
+                                    <p>View your registered account details in My Profile.</p>
+                                </div>
+                                <img src="assets/images/icons/profile.svg" alt="">
+                            </div>
+
+                            <div class="setting-item">
+                                <div>
+                                    <strong>Logout</strong>
+                                    <p>End your current banking session.</p>
+                                </div>
+                                <button class="btn btn-outline" type="button" onclick="showLogoutModal()">
+                                    Logout
+                                </button>
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <section id="accountsSection" class="dashboard-section hidden">
+                        <div class="page-heading"><h1>Linked Accounts</h1><p>Connect accounts from participating institutions.</p></div>
+                        <div class="feature-grid"><div class="content-card"><div class="card-heading"><h2>Your linked accounts</h2></div><div id="linkedAccountsList" class="linked-list"></div></div>
+                        <div class="form-card"><h2>Link an account</h2><form id="linkAccountForm"><div class="form-group"><label for="institution">Institution</label><select id="institution" required><option value="">Choose institution</option><option>BOP</option><option>UBL</option><option>Allied Bank</option><option>JazzCash</option><option>HBL</option><option>Meezan Bank</option></select></div><div class="form-group"><label for="linkedAccountNumber">Account / wallet number</label><input id="linkedAccountNumber" minlength="6" maxlength="24" placeholder="Enter account number" required></div><div class="form-group"><label for="linkedAccountType">Account type</label><select id="linkedAccountType"><option>Current</option><option>Savings</option><option>Wallet</option></select></div><button class="btn btn-primary btn-full">Add account</button></form></div></div>
+                    </section>
+                    <section id="cardsSection" class="dashboard-section hidden"><div class="page-heading"><h1>Virtual Cards</h1><p>Create and manage your virtual cards.</p></div><div class="feature-grid"><div class="virtual-card" id="virtualCard"><div class="virtual-card-top"><span>SECURE BANK</span><span>VIRTUAL CARD</span></div><div class="chip"></div><div class="card-number" id="virtualCardNumber">•••• •••• •••• 4821</div><div class="virtual-card-bottom"><div><small>CARD HOLDER</small><strong id="virtualCardHolder">YOUR NAME</strong></div><div><small>VALID THRU</small><strong>12/29</strong></div><b>VISA</b></div></div><div class="content-card"><h2>Card controls</h2><p class="muted-copy">This virtual card is for display purposes only.</p><div class="card-control-row"><span>Card status</span><strong id="cardStatus" class="status-pill">Active</strong></div><button class="btn btn-outline" id="freezeCardBtn" type="button">Freeze card</button><button class="btn btn-primary" id="newCardBtn" type="button">Generate new card</button></div></div></section>
+                    <section id="analyticsSection" class="dashboard-section hidden"><div class="page-heading"><h1>Analytics & Budget</h1><p>Understand your monthly money activity.</p></div><div class="insight-grid"><div class="mini-stat"><span>Total income</span><strong id="analyticsIncome">Rs. 0</strong></div><div class="mini-stat"><span>Total expenses</span><strong id="analyticsExpense">Rs. 0</strong></div><div class="mini-stat"><span>Net activity</span><strong id="analyticsNet">Rs. 0</strong></div></div><div class="content-card"><div class="card-heading"><h2>Monthly spending overview</h2></div><div id="spendingBars" class="spending-bars"></div><form id="budgetForm" class="inline-form"><div class="form-group"><label for="budgetAmount">Monthly budget (PKR)</label><input type="number" id="budgetAmount" min="1" placeholder="e.g. 50000" required></div><button class="btn btn-primary">Save budget</button></form><p id="budgetFeedback" class="muted-copy"></p></div></section>
+                    <section id="securitySection" class="dashboard-section hidden"><div class="page-heading"><h1>Security Centre</h1><p>Manage your account security settings.</p></div><div class="feature-grid"><div class="content-card"><h2>Two-step verification</h2><p class="muted-copy">Generate a one-time code. Never enter a real banking OTP here.</p><button class="btn btn-primary" id="generateOtpBtn" type="button">Generate OTP</button><div id="otpDisplay" class="otp-display" aria-live="polite">------</div><p id="otpTimer" class="muted-copy">Code expires in 60 seconds.</p></div><div class="content-card"><h2>Recent login activity</h2><div class="activity-row"><span>Current browser session</span><strong class="status-pill">Active</strong></div><div class="activity-row"><span>Last sign-in</span><strong id="lastLoginTime">This session</strong></div><div class="activity-row"><span>Account protection</span><strong>PIN check</strong></div><button class="btn btn-outline" id="securityResetBtn" type="button">Reset security state</button></div></div></section>
+                    <section id="billsSection" class="dashboard-section hidden"><div class="page-heading"><h1>Bill Payments</h1><p>Pay utility bills and mobile recharge from your balance.</p></div><div class="feature-grid"><div class="content-card bill-tile"><span>⚡</span><h3>Electricity</h3><p>IESCO / LESCO / FESCO</p><button class="btn btn-primary" data-bill="Electricity">Pay bill</button></div><div class="content-card bill-tile"><span>🔥</span><h3>Gas</h3><p>SNGPL / SSGC</p><button class="btn btn-primary" data-bill="Gas">Pay bill</button></div><div class="content-card bill-tile"><span>💧</span><h3>Water</h3><p>Water utility</p><button class="btn btn-primary" data-bill="Water">Pay bill</button></div><div class="content-card bill-tile"><span>▣</span><h3>Mobile recharge</h3><p>Jazz / Zong / Ufone / Telenor</p><button class="btn btn-primary" data-bill="Mobile Recharge">Recharge</button></div></div></section>
+                    <section id="supportSection" class="dashboard-section hidden"><div class="page-heading"><h1>Help & Support</h1><p>Ask the assistant about using Secure Bank.</p></div><div class="support-layout"><div class="content-card"><div class="chat-head"><div class="support-avatar">SB</div><div><strong>Secure Bank Assistant</strong><small>Automated support</small></div><span class="status-pill">Online</span></div><div id="chatMessages" class="chat-messages"><div class="chat-bubble bot">Hello! I can help with transfers, cards, linked accounts and security features. What would you like to know?</div></div><form id="chatForm" class="chat-form"><input id="chatInput" placeholder="Ask a question..." autocomplete="off" required><button class="btn btn-primary">Send</button></form></div><div class="content-card"><h2>Quick help</h2><p>• Transfers work only between registered users.</p><p>• Linked bank accounts are examples only.</p><p>• No real payments or bank connections are made.</p><p>• Use the contact section to reach the project creator.</p></div></div></section>
+                </div>
+
+            </main>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         LOGOUT CONFIRMATION MODAL
+    =============================== -->
+
+    <div class="modal-overlay hidden" id="logoutModal">
+
+        <div class="modal-box">
+
+            <img src="assets/images/icons/logout.svg" alt="Logout">
+
+            <h2>Logout from Account?</h2>
+
+            <p>Are you sure you want to end your banking session?</p>
+
+            <div class="modal-buttons">
+
+                <button class="btn btn-light" type="button" onclick="closeLogoutModal()">
+                    Cancel
+                </button>
+
+                <button class="btn btn-danger" type="button" onclick="logoutUser()">
+                    Logout
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ==============================
+         AUTOMATIC SESSION TIMEOUT MODAL
+    =============================== -->
+
+    <div class="modal-overlay hidden" id="timeoutModal">
+
+        <div class="modal-box">
+
+            <img src="assets/images/icons/clock.svg" alt="Session Timeout">
+
+            <h2>Session Timeout</h2>
+
+            <p>You have been inactive for 2 minutes.</p>
+
+            <p>You will be logged out automatically.</p>
+
+            <div class="timeout-countdown" id="timeoutCountdown">
+                Logging out...
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ==============================
+         NOTIFICATION MESSAGE
+    =============================== -->
+
+    <div class="notification hidden" id="notification" role="status" aria-live="polite">
+        <span id="notificationMessage"></span>
+        <button type="button" id="closeNotification" aria-label="Close notification">
+            ×
+        </button>
+    </div>
+
+
+
+    <script>
+        function sendContactToWhatsApp(event) {
+            event.preventDefault();
+
+            const name = document.getElementById("contactName").value.trim();
+            const phone = document.getElementById("contactPhone").value.trim();
+            const email = document.getElementById("contactEmail").value.trim() || "Not provided";
+            const message = document.getElementById("contactMessage").value.trim();
+            const consent = document.getElementById("contactConsent").checked;
+
+            if (!name || !phone || !message || !consent) {
+                alert("Please complete all fields and agree before continuing.");
+                return;
+            }
+
+            const creatorWhatsApp = "923704347659";
+            const whatsappMessage =
+                "New Website Query\n\n" +
+                "Name: " + name + "\n" +
+                "Phone: " + phone + "\n" +
+                "Email: " + email + "\n\n" +
+                "Query: " + message;
+
+            const whatsappUrl = "https://wa.me/" + creatorWhatsApp +
+                "?text=" + encodeURIComponent(whatsappMessage);
+
+            window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+        }
+    </script>
+\n    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
